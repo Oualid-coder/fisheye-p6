@@ -1,6 +1,6 @@
 # FishEye
 
-Site statique présentant des photographes indépendants et leurs réalisations. Le README d'origine du dépôt l'identifie comme le « P6 – Parcours Front-end ».
+Site statique présentant des photographes indépendants et leurs réalisations. Projet 6 du parcours Front-end.
 
 ## Fonctionnalités
 
@@ -74,14 +74,3 @@ python3 -m http.server 8000
 ```
 
 Puis ouvrir `http://localhost:8000/index.html`.
-
-## Tests
-
-Le dépôt ne contient aucun test automatisé.
-
-## Points à confirmer
-
-- Le cadre exact du projet (formation, cahier des charges) n'apparaît pas dans le code ; seul l'intitulé « P6 – Parcours Front-end » y figure.
-- ESLint est configuré mais n'est déclaré nulle part comme dépendance : la version utilisée et la commande de lint ne sont pas définies dans le dépôt.
-- Le niveau de conformité en accessibilité n'est documenté par aucun rapport d'audit dans le dépôt.
-- Les feuilles de style ne contiennent aucune media query : le comportement sur mobile est à vérifier.
